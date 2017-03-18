@@ -1,5 +1,11 @@
-Iscriversi al sito della comunità di SOD è utile per due motivi:
-* dal 2014 lo abbiamo usato per mappare la comunità italiana di persone interessate agli Open Data, sia geograficamente che economicamente. Tutto è partito da [una discussione in lista](https://groups.google.com/d/msg/spaghettiopendata/GwcpyKrMYWg/AK38nsBSBTAJ): la mappa si trova alla [pagina Community](http://www.spaghettiopendata.org/community) e si può navigare sia come lista che come [mappa geografica](http://www.spaghettiopendata.org/community/map). Se vuoi essere presente nell'elenco, [iscriviti pure](https://github.com/spaghetti-open-data/website/wiki/Come-iscriversi-al-sito) e completa il profilo pubblico;
+Premessa: la comunità di Spaghetti Open Data (_SOD per brevità_) ha due luoghi principali dove discute
+1. [la mailing-list](https://groups.google.com/forum/#!forum/spaghettiopendata) è il principale luogo di discussione. E' un classico Google User Group, che permette di scrivere e ricevere le discussioni sia via mail che via web, oppure con un digest configurabile a piacere (_con aggiornamento settimanale, giornaliero, etc.._). Per saperne di più sui gruppi su Google, [ecco un minimo di guida](https://support.google.com/groups/answer/1067205?hl%3Den%26ref_topic%3D2458614);
+1. [il sito web spaghettiopendata.org], dove raccogliamo alcuni documenti principali e i raduni che abbiamo fatto negli anni. 
+
+## Perché iscriversi al sito
+
+Iscriversi al sito  è utile per due motivi:
+* dal 2014 lo abbiamo usato per **mappare la comunità italiana di persone interessate agli Open Data**, sia geograficamente che dal punto di vista della filiera (_l'ambito in cui ci si trova, l'ordine di grandezza del reddito frutto del lavoro attorno agli Open Data, etc_). Tutto è partito da [una discussione in lista SOD](https://groups.google.com/d/msg/spaghettiopendata/GwcpyKrMYWg/AK38nsBSBTAJ): la mappa si trova alla [pagina Community](http://www.spaghettiopendata.org/community) e si può navigare sia come lista che come [mappa geografica](http://www.spaghettiopendata.org/community/map). Se vuoi essere presente nell'elenco, [iscriviti pure](https://github.com/spaghetti-open-data/website/wiki/Come-iscriversi-al-sito) e completa il profilo pubblico;
 
 ![Community SOD come lista](https://github.com/spaghetti-open-data/website/blob/master/img-guida/mappa-lista-community-SOD.jpg)
 
@@ -7,7 +13,7 @@ Iscriversi al sito della comunità di SOD è utile per due motivi:
 
 Ricorda che ogni utente del sito ha un blog personale dove può scrivere, se lo desidera: i blog sono aggregati nella sezione "[Blog collettivo](http://www.spaghettiopendata.org/blog)".
 
-## Come fare
+## Come fare per
 
 Ecco alcune informazioni di base sul sito di spaghettiopendata.org:
 1. [come iscriversi](https://github.com/spaghetti-open-data/website/wiki/Come-iscriversi-al-sito) a spaghettiopendata.org
