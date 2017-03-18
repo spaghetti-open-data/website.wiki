@@ -3,7 +3,7 @@ Se ci sono problemi di qualsiasi natura al sito, tra cui:
 * c'è un errore sul database MySql;
 * altro...
 
-Inserisci una nuova issue andando alla pagina "[Issues](https://github.com/spaghetti-open-data/website/issues)" e cliccando il pulsante in alto a destra "[New Issue]"(https://github.com/spaghetti-open-data/website/issues/new), inserendo:
+Inserisci una nuova issue andando alla pagina "[Issues](https://github.com/spaghetti-open-data/website/issues)" e cliccando il pulsante in alto a destra "[New Issue](https://github.com/spaghetti-open-data/website/issues/new)", inserendo:
 * un titolo breve ma chiaro;
 * una descrizione con un link diretto al problema, se possibile.
 
