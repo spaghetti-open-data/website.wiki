@@ -1,5 +1,5 @@
 Premessa: la comunità di Spaghetti Open Data (_SOD per brevità_) ha due luoghi principali dove discute
-1. [la mailing-list](https://groups.google.com/forum/#!forum/spaghettiopendata) è il principale luogo di discussione. E' un classico Google User Group, che permette di scrivere e ricevere le discussioni sia via mail che via web, oppure con un digest configurabile a piacere (_con aggiornamento settimanale, giornaliero, etc.._). Per saperne di più sui gruppi su Google, [ecco un minimo di guida](https://support.google.com/groups/answer/1067205?hl%3Den%26ref_topic%3D2458614);
+1. [la mailing-list](https://groups.google.com/forum/#!forum/spaghettiopendata) è il principale: è un classico Google User Group, che permette di scrivere e ricevere le discussioni sia via mail che via web, oppure con un digest configurabile a piacere che arriva direttamente nella casella di posta (_con aggiornamento settimanale, giornaliero, etc.._). Per saperne di più sui gruppi su Google, [ecco un minimo di guida](https://support.google.com/groups/answer/1067205?hl%3Den%26ref_topic%3D2458614);
 1. [il sito web spaghettiopendata.org], dove raccogliamo alcuni documenti principali e i raduni che abbiamo fatto negli anni. 
 
 ## Perché iscriversi al sito
