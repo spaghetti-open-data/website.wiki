@@ -1,6 +1,6 @@
 Precondizione: essere iscritti al sito spaghettiopendata.org. Se non si è iscritti, [ecco come crearsi un utente](https://github.com/spaghetti-open-data/website/wiki/Come-iscriversi-al-sito).
 
-#Iscriversi a OpenDataFest
+## Iscriversi a OpenDataFest
 
 Ecco i principali passaggi per iscriversi:
 1. effettuare il login nel sito spaghettiopendata.org;
