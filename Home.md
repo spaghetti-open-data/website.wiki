@@ -1,5 +1,5 @@
 Iscriversi al sito della comunità di SOD è utile per due motivi:
-* dal 2014 lo abbiamo usato per mappare la comunità italiana di persone interessate agli Open Data, sia geograficamente che economicamente. Tutto è partito da [una discussione in lista](https://groups.google.com/d/msg/spaghettiopendata/GwcpyKrMYWg/AK38nsBSBTAJ): la mappa si trova alla [pagina Community](http://www.spaghettiopendata.org/community) e si può navigare sia come lista che come [mappa geografica](http://www.spaghettiopendata.org/community/map). Se vuoi essere presente nell'elenco, iscriviti pure e completa il profilo pubblico;
+* dal 2014 lo abbiamo usato per mappare la comunità italiana di persone interessate agli Open Data, sia geograficamente che economicamente. Tutto è partito da [una discussione in lista](https://groups.google.com/d/msg/spaghettiopendata/GwcpyKrMYWg/AK38nsBSBTAJ): la mappa si trova alla [pagina Community](http://www.spaghettiopendata.org/community) e si può navigare sia come lista che come [mappa geografica](http://www.spaghettiopendata.org/community/map). Se vuoi essere presente nell'elenco, [iscriviti pure](https://github.com/spaghetti-open-data/website/wiki/Come-iscriversi-al-sito) e completa il profilo pubblico;
 
 ![Community SOD come lista](https://github.com/spaghetti-open-data/website/blob/master/img-guida/mappa-lista-community-SOD.jpg)
 
