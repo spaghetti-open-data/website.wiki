@@ -19,4 +19,4 @@ Ecco alcune informazioni di base sul sito di spaghettiopendata.org:
 1. [come iscriversi](https://github.com/spaghetti-open-data/website/wiki/Come-iscriversi-al-sito) a spaghettiopendata.org
    * [come aggiornare il profilo utente](https://github.com/spaghetti-open-data/website/wiki/Come-aggiornare-il-profilo-utente) per essere visibile correttamente nella pagina "Community"
    * [come iscriversi al raduno X](https://github.com/spaghetti-open-data/website/wiki/Come-iscriversi-al-raduno-X)
-1. se ci sono eventuali problemi, cosa fare e a chi chiedere delucidazioni
+1. se ci sono eventuali problemi, [cosa fare e a chi chiedere delucidazioni](https://github.com/spaghetti-open-data/website/wiki/Segnalare-qualcosa-che-non-va)
