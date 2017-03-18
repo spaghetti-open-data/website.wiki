@@ -18,5 +18,5 @@ Ricorda che ogni utente del sito ha un blog personale dove può scrivere, se lo 
 Ecco alcune informazioni di base sul sito di spaghettiopendata.org:
 1. [come iscriversi](https://github.com/spaghetti-open-data/website/wiki/Come-iscriversi-al-sito) a spaghettiopendata.org
    * [come aggiornare il profilo utente](https://github.com/spaghetti-open-data/website/wiki/Come-aggiornare-il-profilo-utente) per essere visibile correttamente nella pagina "Community"
-   * [come iscriversi al raduno 2017 - OpenDataFest]
+   * [come iscriversi al raduno 2017 - OpenDataFest](https://github.com/spaghetti-open-data/website/wiki/Come-iscriversi-a-OpenDataFest)
 1. se ci sono eventuali problemi, cosa fare e a chi chiedere delucidazioni
