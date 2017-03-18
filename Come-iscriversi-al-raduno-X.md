@@ -17,7 +17,7 @@ Ci aiuta anche nella logistica delle sale, per capire come fare eventuali variaz
 Le sessioni a scelta nel raduno si dividono in tre diversi temi, a seconda delle giornate a cui si riferiscono.
 
 Ecco come fare:
-1. andare alla pagina che raccoglie tutte le sessioni disponibili
+1. andare alla pagina che raccoglie tutte le sessioni disponibili, raggiungibile dalla voce "[Vedi tutte le sessioni](http://www.spaghettiopendata.org/conf/sessioni)" all'interno del menù a sinistra;
 1. selezionare una o più sessioni a cui vogliamo andare, cliccando il titolo e il pulsate "Partecipo" all'interno di ogni sessione
 
 Potrai verificare le sessioni a cui sei iscritto alla pagina "[Le sessioni a cui partecipo](http://www.spaghettiopendata.org/conf/sessioni/iscrizioni)", raggiungibile anche attraverso il menù alla sinistra della schermata.
