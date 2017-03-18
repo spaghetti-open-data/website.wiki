@@ -28,3 +28,8 @@ Puoi anche proporre una tua sessione: è sufficiente andare su “[Invia una pro
 
 La pagina che dovrai compilare è come questa:
 ![Sessioni a scelta](https://github.com/spaghetti-open-data/website/blob/master/img-guida/iscrizione-proposta-sessione-raduno.jpg)
+
+Il "Tipo di attività" dipende dalle giornate del programma in cui pensi di inserire la sessione: tipicamente la situazione è questa:
+- il primo giorno c'è il momento (Un)Conference del pomeriggio;
+- il secondo giorno ci sono le sessioni di Civic Hackathon(s);
+- il terzo giorno ci sono le sessioni dedicate alla FormAzione.
