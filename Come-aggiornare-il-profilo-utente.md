@@ -22,3 +22,9 @@ A questo punto ci sono alcune informazioni da inserire:
 - **Comunità di appartenenza**: è utile per capire il tipo di persone raccolte attorno agli Open Data. Potrebbero essere motivazioni diverse, lavoro o studio. Si possono selezionare più voci tra quelle proposte;
 - **Tag con cui ti identifichi**: una o più parole chiave che riassumono chi sei;
 - **Descrizione**: un breve testo dove potersi raccontare.
+
+### Inserire i profili social
+
+Cliccando la seconda voce del menù a sinistra, "Account social", è possibile inserire i propri profili relativi ai Social Media. 
+
+![Profili social](https://github.com/spaghetti-open-data/website/blob/master/img-guida/profilo-utente-agg-social.jpg)
