@@ -21,4 +21,4 @@ A questo punto ci sono alcune informazioni da inserire:
 - **Città di cui mi interesso**: indica una o più città che per lavoro o per diletto potrebbero essere oggetto di qualche attività: dal monitoraggio ad un vero e proprio ruolo attivo sul tema Open Data e affini;
 - **Comunità di appartenenza**: è utile per capire il tipo di persone raccolte attorno agli Open Data. Potrebbero essere motivazioni diverse, lavoro o studio. Si possono selezionare più voci tra quelle proposte;
 - **Tag con cui ti identifichi**: una o più parole chiave che riassumono chi sei;
-- ****Descrizione**: un breve testo dove potersi raccontare.
+- **Descrizione**: un breve testo dove potersi raccontare.
