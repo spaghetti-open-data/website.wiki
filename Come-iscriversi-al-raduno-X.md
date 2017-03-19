@@ -9,16 +9,22 @@ Ecco i principali passaggi per iscriversi:
 
 ![Iscrizione al raduno](https://github.com/spaghetti-open-data/website/blob/master/img-guida/iscrizione-raduno.jpg)
 
-A questo punto è utile controllare le sessioni a scelta del programma del raduno e iscriversi a quelle desiderate, stando attenti a non iscriversi a eventuali sessioni parallele. Non preoccuparti troppo, non è un segnale vincolante: è solo un modo per capire più o meno quanto interesse c'è intorno alle singole proposte.
-Ci aiuta anche nella logistica delle sale, per capire come fare eventuali variazioni nel programma.
+A questo punto è utile controllare le sessioni a scelta del programma del raduno e iscriversi a quelle desiderate, stando attenti a non iscriversi a eventuali sessioni parallele. Non preoccuparti troppo, non è un segnale vincolante: è solo un modo per capire quanto interesse c'è intorno alle singole proposte.
+Ci aiuta anche nella logistica delle sale e per capire come fare eventuali variazioni nel programma.
 
 ## Iscriversi ad una o più sessioni a scelta del raduno
 
 Le sessioni a scelta nel raduno si dividono in tre diversi temi, a seconda delle giornate a cui si riferiscono.
+Nella situazione classica ci sono tre tipologie:
+- il primo giorno del raduno c'è il momento (Un)Conference del pomeriggio, come fosse un Barcamp;
+- il secondo giorno è la giornata dell'hackathon: ci sono le sessioni parallele di Civic Hackathon(s);
+- il terzo giorno è la giornata dedicata alla formazione: ci sono le sessioni parallele dedicate alla FormAzione.
 
 Ecco come fare:
 1. andare alla pagina che raccoglie tutte le sessioni disponibili, raggiungibile dalla voce "[Vedi tutte le sessioni](http://www.spaghettiopendata.org/conf/sessioni)" all'interno del menù a sinistra;
-1. selezionare una o più sessioni a cui vogliamo andare, cliccando il titolo e il pulsate "Partecipo" all'interno di ogni sessione
+1. selezionare una o più sessioni a cui vogliamo partecipare, cliccando il titolo e il pulsate "Partecipo" all'interno di ogni sessione.
+
+Di solito chi ha proposto la sessione ha scritto un thread dedicato in mailing-list dove raccogliere spunti e commenti.
 
 Potrai verificare le sessioni a cui sei iscritto alla pagina "[Le sessioni a cui partecipo](http://www.spaghettiopendata.org/conf/sessioni/iscrizioni)", raggiungibile anche attraverso il menù alla sinistra della schermata.
 
