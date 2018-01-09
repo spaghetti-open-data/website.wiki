@@ -9,7 +9,7 @@ Iscriversi al sito  è utile per due motivi:
 
 ![Community SOD come lista](https://github.com/spaghetti-open-data/website/blob/master/img-guida/mappa-lista-community-SOD.jpg)
 
-* in occasione dei raduni (dal 2013 al 2016 compresi) abbiamo usato il sito per gestire l'iscrizione e la logistica dei nostri incontri annuali: nella pagina "[Altri raduni](http://www.spaghettiopendata.org/page/altri-raduni)" si possono vedere i raduni passati.
+* in occasione dei raduni (dal 2013 al 2017 compresi) abbiamo usato il sito per gestire l'iscrizione e la logistica dei nostri incontri annuali: nella pagina "[Altri raduni](http://www.spaghettiopendata.org/page/altri-raduni)" si possono vedere i raduni passati.
 
 Ricorda che ogni utente del sito ha un blog personale dove può scrivere, se lo desidera: i blog sono aggregati nella sezione "[Blog collettivo](http://www.spaghettiopendata.org/blog)".
 
