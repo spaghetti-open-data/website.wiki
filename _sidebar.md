@@ -3,5 +3,6 @@
    * [iscriversi al sito](https://github.com/spaghetti-open-data/website/wiki/Come-iscriversi-al-sito)
    * [aggiornare il profilo](https://github.com/spaghetti-open-data/website/wiki/Come-aggiornare-il-profilo-utente) 
    * [iscriversi al raduno X](https://github.com/spaghetti-open-data/website/wiki/Come-iscriversi-al-raduno-X)
+   * [iscriversi a MERGE-it 2018](https://github.com/spaghetti-open-data/website/wiki/Come-iscriversi-a-SOD-a-MERGE-it-2018)
    * inserire un nuovo blog post
    * [segnalare qualcosa che non va](https://github.com/spaghetti-open-data/website/wiki/Segnalare-qualcosa-che-non-va)
