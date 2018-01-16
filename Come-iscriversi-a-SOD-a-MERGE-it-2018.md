@@ -22,5 +22,3 @@ A questo punto:
 
 1. selezionare "Sì" nella voce "Partecipo a MERGE-IT 2018" in fondo alla pagina e cliccare il pulsante "Salva" sottostante;
 1. andare alla pagina "[Chi viene al raduno](http://www.spaghettiopendata.org/conf/iscritti)" e verificare che si è presenti tra i partecipanti che sono elencati.
-
-Nota: non tenere alcun conto del pulsante "Voglio partecipare" nella pagina con i partecipanti.
