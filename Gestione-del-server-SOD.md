@@ -7,6 +7,7 @@ Il server è [una droplet gestita via Digital Ocean](https://www.digitalocean.co
 
 ## Costi (annui)
 Dominio: 18.9€
+
 Server: 
 
 ## Cosa fare quando il sito è down
