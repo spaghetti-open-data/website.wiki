@@ -2,7 +2,7 @@ La comunità di Spaghetti Open Data (_SOD per brevità_) ha due luoghi principal
 1. [la mailing-list](https://groups.google.com/forum/#!forum/spaghettiopendata) è il principale: è un classico Google User Group, che permette di scrivere e ricevere le discussioni sia via mail che via web, oppure con un digest configurabile a piacere che arriva direttamente nella casella di posta (_con aggiornamento settimanale, giornaliero, etc.._). Per saperne di più sui gruppi su Google, [ecco un minimo di guida](https://support.google.com/groups/answer/1067205?hl%3Den%26ref_topic%3D2458614);
 1. [il sito web spaghettiopendata.org](http://www.spaghettiopendata.org), dove ci sono alcuni documenti principali e i raduni che abbiamo fatto negli anni, assieme alle regole di comportamento e alla mappa della comunità.
 
-## Perché iscriversi al sito
+## Perché iscriversi al sito (funzione attiva fino alla primavera del 2018)
 
 Iscriversi al sito  è utile per due motivi:
 * dal 2014 lo abbiamo usato per **mappare la comunità italiana di persone interessate agli Open Data**, sia geograficamente che dal punto di vista della filiera (_l'ambito in cui ci si trova, l'ordine di grandezza del reddito frutto del lavoro attorno agli Open Data, etc_). Tutto è partito da [una discussione in lista SOD](https://groups.google.com/d/msg/spaghettiopendata/GwcpyKrMYWg/AK38nsBSBTAJ): la mappa si trova alla [pagina Community](http://www.spaghettiopendata.org/community) e si può navigare sia come lista che come [mappa geografica](http://www.spaghettiopendata.org/community/map). Se vuoi essere presente nell'elenco, [iscriviti pure](https://github.com/spaghetti-open-data/website/wiki/Come-iscriversi-al-sito) e completa il profilo pubblico;
